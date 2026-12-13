@@ -4,7 +4,9 @@ Logistics and supply chain professional. I am building an **Open-Source Logistic
 Chain Resilience Framework for U.S. Manufacturers**: five small, inspectable tools that a logistics team at a
 small or mid-sized manufacturer can run without buying an enterprise visibility platform.
 
-Publications, teaching and background: **[rakib0123bd.github.io](https://rakib0123bd.github.io/)**
+Publications, teaching and background: **[rakib0123bd.github.io](https://rakib0123bd.github.io/)** &middot;
+[Google Scholar](https://scholar.google.com/citations?user=t8j2gHkAAAAJ&hl=en) &middot;
+[ORCID](https://orcid.org/0009-0009-9676-1026)
 
 ## The framework
 
