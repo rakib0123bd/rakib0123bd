@@ -5,7 +5,7 @@ Chain Resilience Framework for U.S. Manufacturers**: five small, inspectable too
 small or mid-sized manufacturer can run without buying an enterprise visibility platform.
 
 Publications, teaching and background: **[rakib0123bd.github.io](https://rakib0123bd.github.io/)** &middot;
-[Google Scholar](https://scholar.google.com/citations?user=t8j2gHkAAAAJ&hl=en) &middot;
+[Google Scholar](https://scholar.google.com/citations?user=t8j2gHkAAAAJ&hl=en) (127 citations, h-index 6, as of 12 December 2026) &middot;
 [ORCID](https://orcid.org/0009-0009-9676-1026) &middot;
 [LinkedIn](https://www.linkedin.com/in/molla-al-rakib-hasan-48413b32)
 
