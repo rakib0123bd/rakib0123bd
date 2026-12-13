@@ -6,7 +6,8 @@ small or mid-sized manufacturer can run without buying an enterprise visibility 
 
 Publications, teaching and background: **[rakib0123bd.github.io](https://rakib0123bd.github.io/)** &middot;
 [Google Scholar](https://scholar.google.com/citations?user=t8j2gHkAAAAJ&hl=en) &middot;
-[ORCID](https://orcid.org/0009-0009-9676-1026)
+[ORCID](https://orcid.org/0009-0009-9676-1026) &middot;
+[LinkedIn](https://www.linkedin.com/in/molla-al-rakib-hasan-48413b32)
 
 ## The framework
 
